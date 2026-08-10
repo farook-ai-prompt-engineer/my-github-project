@@ -1,0 +1,1 @@
+print(ithu farook_text2_txt file creat from git)
